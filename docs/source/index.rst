@@ -46,6 +46,7 @@
    conferences/ML4Fluids2024
    conferences/CYPHER2025
    conferences/ML4Fluids2026
+   conferences/CTRSP2026
 
 .. toctree::
    :caption: Extras
