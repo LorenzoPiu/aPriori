@@ -203,10 +203,9 @@ of physics and machine learning in scientific modeling. Instead of asking
 neural networks to generalize reliably to every possible condition, we exploit
 their regression capabilities where sufficient data are available and use
 physics-based models as a fallback where confidence in the learned mapping
-is low.
-
-**Physics-based and data-driven models are therefore viewed as complementary
-rather than competing approaches.**
+is low. Deep learning then becomes only a controlled enhancement to existing 
+physics-based models, and the main neural network's requirement is moved from 
+**generalization** to the **identification** of regions of scarce data coverage.
 
 The results presented here constitute an *a priori* assessment. Future work
 will investigate the behavior of the hybrid closure *a posteriori* in LES.
